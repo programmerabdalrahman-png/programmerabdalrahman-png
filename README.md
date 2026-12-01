@@ -25,6 +25,7 @@ I enjoy solving problems, learning new technologies, and building practical soft
  Contact
 
 - Email: programmer.abdalrahman@gmail.com
+- Phone: +962 792888316
 - Location: Aqaba, Jordan
 
 

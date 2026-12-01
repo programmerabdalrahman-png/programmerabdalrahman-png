@@ -49,8 +49,10 @@ Development Tools
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 
-  GitHub Statistics
+ 
+ GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=programmerabdalrahman-png&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=programmerabdalrahman-png&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=programmerabdalrahman-png&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=programmerabdalrahman-png&layout=compact&theme=tokyonight)
+

@@ -1,16 +1,28 @@
-## Hi there 👋
+ Hi, I'm Abd Al Rahman Al-Hawari 
 
-<!--
-**programmerabdalrahman-png/programmerabdalrahman-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Software Developer | Jordan 🇯🇴
 
-Here are some ideas to get you started:
+I'm a Software Developer with 3 years of experience in building software applications, web development, and mobile application development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving problems, learning new technologies, and building practical software solutions.
+
+ Technical Skills
+
+- **Programming Languages:** Python, C++, JavaScript, Dart, SQL
+- **Web Development:** HTML5, CSS3, JavaScript
+- **Mobile Development:** Flutter, Dart
+- **Tools:** Git, GitHub
+- **Other Skills:** Data Modeling, Networking, Cybersecurity, Artificial Intelligence
+
+ Featured Projects
+
+- College Competition Management System – Python, Tkinter
+- Environmental Sustainability App – Flutter, Dart
+- Fitness & Workout Tracker – Flutter, Dart
+- Golf Club Website – HTML, CSS, JavaScript
+- Currency Conversion System – Python, JavaScript
+
+ Contact
+
+- Email: programmer.abdalrahman@gmail.com
+- Location: Aqaba, Jordan
